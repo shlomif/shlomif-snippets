@@ -16,7 +16,7 @@ se = set()
 
 
 def ff(a, b):
-    res = pow(a, b) % pow(b, a)
+    res = pow(a, b, pow(b, a))
     return res
 
 
@@ -34,8 +34,27 @@ def g():
     sys.exit()
 
 
-s = 2
-while True:
-    f(s)
-    s += 1
-    print(sorted(se))
+def check(pivot, s):
+    """docstring for check"""
+    for a in range(1, s):
+        b = s - a
+        res = ff(a, b)
+        if res == pivot:
+            return True
+    return False
+
+
+if False:
+    s = 2
+    while True:
+        f(s)
+        s += 1
+        print(sorted(se))
+else:
+    pivot = 1
+    while True:
+        s = 1
+        while not check(pivot, s):
+            s += 1
+        print("Reached {}".format(pivot), flush=True)
+        pivot += 1
