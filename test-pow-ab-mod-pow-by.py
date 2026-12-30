@@ -14,7 +14,7 @@ For a, b, natural numbers, is res ever equal to 3:
 
 ?
 
-(python 3 notation for mudolar exponentiaton: ((a ** b) % (b ** a)) .)
+(python 3 notation for modular exponentiaton: ((a ** b) % (b ** a)) .)
 
 """
 
