@@ -55,6 +55,8 @@ else:
     while True:
         s = 1
         while not check(pivot, s):
+            if not s & (512 - 1):
+                print("Reached {} ; sum={}".format(pivot, s), flush=True)
             s += 1
         print("Reached {}".format(pivot), flush=True)
         pivot += 1
