@@ -8,6 +8,14 @@
 
 """
 
+For a, b, natural numbers, is res ever equal to 3:
+
+<< res = pow(a, b, pow(b, a)) >>
+
+?
+
+(python 3 notation for mudolar exponentiaton: ((a ** b) % (b ** a)) .)
+
 """
 
 import sys
